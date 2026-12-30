@@ -1,0 +1,7 @@
+﻿l_english:
+ zm_undead_culture:0 "Zombies (Infected Group)"
+ zm_collapsed_science:0 "Scientific Research Has Completely Collapsed"
+ zm_collapsed_science_desc:0 "The Zombie Nation produces no scientific innovation and does not accept the spread of technology; horde evolution is part of the epidemic mechanics."
+ zm_state_living_population:0 "Living population: [State.MakeScope.Var('zm_living_count').GetValue|D]"
+ zm_state_refugee_population:0 "Still displaced: [State.MakeScope.Var('zm_refugees_displaced').GetValue|D]"
+ zm_ruined_state_desc:0 "Civilian economic output and ordinary research collapse; the living flee or convert, while military rally points continue to operate."

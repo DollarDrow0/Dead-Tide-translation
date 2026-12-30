@@ -1,0 +1,10 @@
+﻿l_english:
+ zm_reclaim_homeland:0 "Launch a Reconquest Campaign"
+ zm_reclaim_homeland_desc:0 "Add a war goal to reclaim lost territory to the current war against the horde. After executing the goal and completing the war settlement, gain a six-calendar-month truce; when it ends, the horde resumes its offensive. Liberated areas retain a small number of residual zombies; after the garrison keeps them suppressed, refugees gradually return."
+ zm_reclaim_state:0 "Reclaim Horde-Occupied Territory"
+ zm_reclaim_state_desc:0 "Retake territory controlled by the horde, restore human administration, and clear infected areas."
+ dp_zm_reconquest:0 "Reconquest War"
+ dp_zm_reconquest_desc:0 "Retake lost territory controlled by the horde through a military counteroffensive."
+ dp_zm_reconquest_tooltip:0 "Launch a war of reconquest against the horde."
+ zm_reconstruction:0 "Post-Liberation Reconstruction"
+ zm_reconstruction_desc:0 "Residual zombies are continuously cleared by the garrison, and registered refugees return home in stages once the situation stabilizes."

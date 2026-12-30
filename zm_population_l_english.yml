@@ -1,0 +1,9 @@
+﻿l_english:
+ zm_state_corpse_population:0 "Zombie count: #variable [State.MakeScope.Var('zm_zombie_count').GetValue|D]#!"
+ zm_state_collapse_threshold:0 "Collapse threshold: [State.MakeScope.Var('zm_outbreak_threshold').GetValue|D]　Pressure: [State.MakeScope.Var('zm_pressure').GetValue|0]/100"
+ zm_state_corpse_change:0 "Change this week: [State.MakeScope.Var('zm_zombies_delta').GetValue|+D]"
+ zm_country_corpse_population:0 "Zombies in our territory: #variable [Country.MakeScope.Var('zm_zombie_total').GetValue|D]#!"
+ zm_country_infected_states:0 "Areas affected: [Country.MakeScope.Var('zm_infected_states_count').GetValue|0]　Updated weekly"
+ zm_corpse_population_tooltip:0 "The zombie count is based on the actual population of zombie groups; ordinary areas also display a count, while healthy areas show 0. Reaching a state's threshold causes loss of control, with the last contested state settled safely after a two-day delay. Each week, the living in the Zombie Nation first flee to neighboring human-controlled areas as refugees, and the remaining 15% convert; if fewer than 1,000 remain, all convert. Liberation clears 95% of the horde, with remnants no more than 20% of the threshold, and refugees return every 28 days at 10% of the remaining registered population. Every 10,000 zombies can support one 1,000-strong camp, and each state can muster at most 12 camps every 28 days."
+ zm_local_sweep_button:0 "Concentrated Sweep: £10000 / Eliminate 80%"
+ zm_local_sweep_tooltip:0 "Pay 10000 to eliminate 80% of the zombies in this state. Cooldown: 14 days. If the count falls below 50, the infected area is cleared and 90 days of reinfection protection are gained. Only infected areas in our own country can use this action."
