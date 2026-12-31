@@ -1,0 +1,27 @@
+﻿INJECT:mobilization_option_basic_supplies = {
+    possible = {
+        NOT = { c:ZMB ?= this }
+    }
+}
+
+# Добавляем новую бесплатную опцию для зомби
+mobilization_option_zombie_no_supplies = {
+    texture = "gfx/interface/icons/mobilization_options/basic_supplies.dds"
+    
+    # Обязательно укажи ту же группу, что и у basic_supplies (обычно supplies)
+    group = supplies
+    
+    possible = {
+        c:ZMB ?= this
+    }
+    
+    upkeep_modifier = {
+    }
+    
+    unit_modifier = {
+    }
+    
+    ai_weight = {
+        value = 1000
+    }
+}
